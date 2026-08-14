@@ -1,0 +1,27 @@
+{
+  "events": [
+    { "date": "2026-01-15", "title": "Faculty pre-instruction activities", "details": "" },
+    { "date": "2026-01-16", "title": "Faculty pre-instruction activities", "details": "" },
+    { "date": "2026-01-19", "title": "Martin Luther King, Jr. Day", "details": "campus closed" },
+    { "date": "2026-01-20", "title": "First Day of Classes", "details": "" },
+    { "date": "2026-03-13", "title": "Last day of class for first session of Spring half-semester classes", "details": "" },
+    { "date": "2026-03-14", "title": "First day of class for second session of Spring half-semester classes", "details": "" },
+    { "date": "2026-03-30", "title": "Spring break", "details": "campus closed" },
+    { "date": "2026-03-31", "title": "Spring break", "details": "campus closed" },
+    { "date": "2026-03-31", "title": "Cesar Chavez Day", "details": "campus closed" },
+    { "date": "2026-04-1", "title": "Spring break", "details": "campus closed" },
+    { "date": "2026-04-2", "title": "Spring break", "details": "campus closed" },
+    { "date": "2026-04-3", "title": "Spring break", "details": "campus closed" },
+    { "date": "2026-04-4", "title": "Spring break", "details": "campus closed" },
+    { "date": "2026-05-8", "title": "Last day of classes", "details": "" },
+    { "date": "2026-05-9", "title": "Final examinations", "details": "" },
+    { "date": "2026-05-10", "title": "Final examinations", "details": "" },
+    { "date": "2026-05-11", "title": "Final examinations", "details": "" },
+    { "date": "2026-05-12", "title": "Final examinations", "details": "" },
+    { "date": "2026-05-13", "title": "Final examinations", "details": "" },
+    { "date": "2026-05-14", "title": "Final examinations", "details": "" },
+    { "date": "2026-05-15", "title": "Commencement", "details": "" },
+    { "date": "2026-05-16", "title": "Commencement", "details": "" },
+    { "date": "2026-05-21", "title": "Grades due from instructors; last day of Spring semester", "details": "" }
+  ]
+}

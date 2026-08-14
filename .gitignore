@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# VSCode
+.vscode/
+
+# Mac
+.DS_Store
+# Environment variables / API keys
+.env
+.env.*
+# Portfolio repository - internal project documentation
+MeetingNotes/
+TeamDoc/

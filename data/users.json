@@ -1,0 +1,787 @@
+{
+    "test": {
+        "password": "test123",
+        "filled_out_form": true,
+        "transcript": {
+            "courses": [
+                {
+                    "term": "Fall 2026",
+                    "course": "CS100",
+                    "grade": "A",
+                    "attempted_units": 3.0,
+                    "description": "Introduction to the Computing Fields",
+                    "earned_units": "3",
+                    "points": "12"
+                },
+                {
+                    "term": "Fall 2026",
+                    "course": "MATH125",
+                    "grade": "A",
+                    "attempted_units": 4.0,
+                    "description": "Pre-Calculus",
+                    "earned_units": "3",
+                    "points": "12"
+                }
+            ],
+            "manual_summary": {}
+        },
+        "profile": {
+            "theme_preference": "Dark"
+        },
+        "profile_pic": "profile_pics/test.png"
+    },
+    "tester": {
+        "password": "123",
+        "filled_out_form": true,
+        "transcript": {
+            "courses": [
+                {
+                    "term": "Fall 2022",
+                    "course": "GEL101",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2022",
+                    "course": "GEW101B",
+                    "grade": "B",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2022",
+                    "course": "HIST130",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2022",
+                    "course": "MATH125",
+                    "grade": "B+",
+                    "attempted_units": 4.0,
+                    "description": "Pre-Calculus"
+                },
+                {
+                    "term": "Fall 2022",
+                    "course": "SPAN101",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Spring 2023",
+                    "course": "AIS150",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Spring 2023",
+                    "course": "CS111",
+                    "grade": "A",
+                    "attempted_units": 4.0,
+                    "description": "Computer Science I"
+                },
+                {
+                    "term": "Spring 2023",
+                    "course": "GES101",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Spring 2023",
+                    "course": "MATH160",
+                    "grade": "B",
+                    "attempted_units": 5.0,
+                    "description": "Calculus with Applications I"
+                },
+                {
+                    "term": "Fall 2023",
+                    "course": "ACCT203",
+                    "grade": "B",
+                    "attempted_units": 4.0,
+                    "description": "Introduction to Accounting for Managers"
+                },
+                {
+                    "term": "Fall 2023",
+                    "course": "CS211",
+                    "grade": "A-",
+                    "attempted_units": 4.0,
+                    "description": "Computer Science II"
+                },
+                {
+                    "term": "Fall 2023",
+                    "course": "GEO102",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2023",
+                    "course": "MATH270",
+                    "grade": "B-",
+                    "attempted_units": 3.0,
+                    "description": "Basic Discrete Mathematics"
+                },
+                {
+                    "term": "Spring 2024",
+                    "course": "CS231",
+                    "grade": "A",
+                    "attempted_units": 4.0,
+                    "description": "Assembly Language and Digital Circuits"
+                },
+                {
+                    "term": "Spring 2024",
+                    "course": "CS311",
+                    "grade": "A-",
+                    "attempted_units": 3.0,
+                    "description": "Data Structures and Algorithms"
+                },
+                {
+                    "term": "Spring 2024",
+                    "course": "ECON201",
+                    "grade": "A",
+                    "attempted_units": 3.0,
+                    "description": "Principles of Microeconomics"
+                },
+                {
+                    "term": "Spring 2024",
+                    "course": "MATH242",
+                    "grade": "A",
+                    "attempted_units": 3.0,
+                    "description": "Introduction to Statistics"
+                },
+                {
+                    "term": "Spring 2024",
+                    "course": "PHIL110",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "CS433",
+                    "grade": "A",
+                    "attempted_units": 3.0,
+                    "description": "Operating Systems"
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "CS436",
+                    "grade": "B",
+                    "attempted_units": 3.0,
+                    "description": "Introduction to Networking"
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "ECON202",
+                    "grade": "A",
+                    "attempted_units": 3.0,
+                    "description": "Principles of Macroeconomics"
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "FMST100",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "PSYC100",
+                    "grade": "B",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "BUS302",
+                    "grade": "A",
+                    "attempted_units": 2.0
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "CIS341",
+                    "grade": "B+",
+                    "attempted_units": 3.0,
+                    "description": "Computer System Analysis and Design"
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "CS443",
+                    "grade": "C+",
+                    "attempted_units": 3.0,
+                    "description": "Database Management Systems"
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "ETST252",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "GES102",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "CIS444",
+                    "grade": "B-",
+                    "attempted_units": 3.0,
+                    "description": "Web Programming"
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "FIN302",
+                    "grade": "A-",
+                    "attempted_units": 2.0
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "MKTG302",
+                    "grade": "A",
+                    "attempted_units": 2.0,
+                    "description": "Foundations of Marketing"
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "PHIL101",
+                    "grade": "A-",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "PSYC350",
+                    "grade": "B+",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "CS481",
+                    "grade": "A",
+                    "attempted_units": 3.0,
+                    "description": "Introduction to Mobile Programming"
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "CS 485",
+                    "grade": "A-",
+                    "attempted_units": 3.0,
+                    "description": "Game Programming"
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "CS 446",
+                    "grade": "A",
+                    "attempted_units": 3.0,
+                    "description": "Cloud Computing"
+                }
+            ],
+            "current": [
+                {
+                    "term": "Spring 2026",
+                    "course": "CIS490",
+                    "grade": null,
+                    "attempted_units": 3.0,
+                    "status": "CURRENT"
+                },
+                {
+                    "term": "Spring 2026",
+                    "course": "CS370",
+                    "grade": null,
+                    "attempted_units": 3.0,
+                    "status": "CURRENT"
+                },
+                {
+                    "term": "Spring 2026",
+                    "course": "LTWR338",
+                    "grade": null,
+                    "attempted_units": 3.0,
+                    "status": "CURRENT"
+                },
+                {
+                    "term": "Spring 2026",
+                    "course": "MGMT302",
+                    "grade": null,
+                    "attempted_units": 2.0,
+                    "status": "CURRENT"
+                },
+                {
+                    "term": "Spring 2026",
+                    "course": "OM302",
+                    "grade": null,
+                    "attempted_units": 2.0,
+                    "status": "CURRENT"
+                }
+            ],
+            "sum_attempted_units_completed_c_or_better": 103.0,
+            "csusm_cum_gpa": "3.597",
+            "overall_totals_attempted": "129.000",
+            "overall_totals_earned": "116.000",
+            "manual_summary": {}
+        },
+        "profile_pic": "profile_pics/tester.png"
+    },
+    "test1": {
+        "password": "test123",
+        "filled_out_form": true
+    },
+    "anna": {
+        "password": "anna123",
+        "filled_out_form": true,
+        "transcript": {
+            "courses": [
+                {
+                    "term": "Fall 2024",
+                    "course": "CS211",
+                    "grade": "A",
+                    "attempted_units": 4.0
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "CS231",
+                    "grade": "A",
+                    "attempted_units": 4.0
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "GEO102",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "LING101",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "MATH270",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "ACCT203",
+                    "grade": "A",
+                    "attempted_units": 4.0
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "CS311",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "CS443",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "ECON202",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "GEL101",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "MUSC120",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "PSYC100",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Summer 2025",
+                    "course": "CS370",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "ANTH240",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "BUS302",
+                    "grade": "A",
+                    "attempted_units": 2.0
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "CIS444",
+                    "grade": "B",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "CS433",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "CS436",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "FIN302",
+                    "grade": "A",
+                    "attempted_units": 2.0
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "GES101",
+                    "grade": "A",
+                    "attempted_units": 4.0
+                }
+            ],
+            "current": [
+                {
+                    "term": "Spring 2026",
+                    "course": "CIS341",
+                    "grade": null,
+                    "attempted_units": 3.0,
+                    "status": "CURRENT"
+                },
+                {
+                    "term": "Spring 2026",
+                    "course": "CIS490",
+                    "grade": null,
+                    "attempted_units": 3.0,
+                    "status": "CURRENT"
+                },
+                {
+                    "term": "Spring 2026",
+                    "course": "ETST221",
+                    "grade": null,
+                    "attempted_units": 3.0,
+                    "status": "CURRENT"
+                },
+                {
+                    "term": "Spring 2026",
+                    "course": "MGMT302",
+                    "grade": null,
+                    "attempted_units": 2.0,
+                    "status": "CURRENT"
+                },
+                {
+                    "term": "Spring 2026",
+                    "course": "MKTG302",
+                    "grade": null,
+                    "attempted_units": 2.0,
+                    "status": "CURRENT"
+                }
+            ],
+            "sum_attempted_units_completed_c_or_better": 62.0,
+            "csusm_cum_gpa": "3.951",
+            "overall_totals_attempted": "110.000",
+            "overall_totals_earned": "110.000"
+        },
+        "profile": {
+            "theme_preference": "Dark"
+        }
+    },
+    "fresh": {
+        "password": "123",
+        "filled_out_form": true,
+        "transcript": {
+            "courses": [],
+            "current": []
+        }
+    },
+    "testertranscript": {
+        "password": "123",
+        "filled_out_form": true,
+        "transcript": {
+            "courses": [
+                {
+                    "term": "Fall 2024",
+                    "course": "CS105",
+                    "grade": "CR",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "CS111",
+                    "grade": "CR",
+                    "attempted_units": 3.0,
+                    "description": "Computer Science I"
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "CS211",
+                    "grade": "A",
+                    "attempted_units": 4.0,
+                    "description": "Computer Science II"
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "CS231",
+                    "grade": "A",
+                    "attempted_units": 4.0,
+                    "description": "Assembly Language and Digital Circuits"
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "ECON201",
+                    "grade": "CR",
+                    "attempted_units": 3.0,
+                    "description": "Principles of Microeconomics"
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "GEO102",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "GEW101B",
+                    "grade": "CR",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "HIST130",
+                    "grade": "CR",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "LING101",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "MATH160",
+                    "grade": "CR",
+                    "attempted_units": 3.0,
+                    "description": "Calculus with Applications I"
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "MATH162",
+                    "grade": "CR",
+                    "attempted_units": 3.0,
+                    "description": "Calculus with Applications, II"
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "MATH270",
+                    "grade": "A",
+                    "attempted_units": 3.0,
+                    "description": "Basic Discrete Mathematics"
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "PSCI100",
+                    "grade": "CR",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2024",
+                    "course": "SPAN202",
+                    "grade": "CR",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "ACCT203",
+                    "grade": "A",
+                    "attempted_units": 4.0,
+                    "description": "Introduction to Accounting for Managers"
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "CS311",
+                    "grade": "A",
+                    "attempted_units": 3.0,
+                    "description": "Data Structures and Algorithms"
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "CS443",
+                    "grade": "A",
+                    "attempted_units": 3.0,
+                    "description": "Database Management Systems"
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "ECON202",
+                    "grade": "A",
+                    "attempted_units": 3.0,
+                    "description": "Principles of Macroeconomics"
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "GEL101",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "MUSC120",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Spring 2025",
+                    "course": "PSYC100",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Summer 2025",
+                    "course": "CS370",
+                    "grade": "A",
+                    "attempted_units": 3.0,
+                    "description": "Introduction to Software Engineering"
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "ANTH240",
+                    "grade": "A",
+                    "attempted_units": 3.0
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "BUS302",
+                    "grade": "A",
+                    "attempted_units": 2.0
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "CIS444",
+                    "grade": "B",
+                    "attempted_units": 3.0,
+                    "description": "Web Programming"
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "CS433",
+                    "grade": "A",
+                    "attempted_units": 3.0,
+                    "description": "Operating Systems"
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "CS436",
+                    "grade": "A",
+                    "attempted_units": 3.0,
+                    "description": "Introduction to Networking"
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "FIN302",
+                    "grade": "A",
+                    "attempted_units": 2.0
+                },
+                {
+                    "term": "Fall 2025",
+                    "course": "GES101",
+                    "grade": "A",
+                    "attempted_units": 4.0
+                }
+            ],
+            "current": [
+                {
+                    "term": "Spring 2026",
+                    "course": "CIS341",
+                    "grade": null,
+                    "attempted_units": 3.0,
+                    "status": "CURRENT"
+                },
+                {
+                    "term": "Spring 2026",
+                    "course": "CIS490",
+                    "grade": null,
+                    "attempted_units": 3.0,
+                    "status": "CURRENT"
+                },
+                {
+                    "term": "Spring 2026",
+                    "course": "ETST221",
+                    "grade": null,
+                    "attempted_units": 3.0,
+                    "status": "CURRENT"
+                },
+                {
+                    "term": "Spring 2026",
+                    "course": "MGMT302",
+                    "grade": null,
+                    "attempted_units": 2.0,
+                    "status": "CURRENT"
+                },
+                {
+                    "term": "Spring 2026",
+                    "course": "MKTG302",
+                    "grade": null,
+                    "attempted_units": 2.0,
+                    "status": "CURRENT"
+                }
+            ],
+            "sum_attempted_units_completed_c_or_better": 89.0,
+            "csusm_cum_gpa": "3.951",
+            "overall_totals_attempted": "110.000",
+            "overall_totals_earned": "110.000",
+            "manual_summary": {}
+        }
+    },
+    "aaa": {
+        "password": "aaa",
+        "filled_out_form": true,
+        "transcript": {
+            "courses": [
+                {
+                    "term": "Spring 2026",
+                    "course": "ACCT203",
+                    "grade": "A",
+                    "attempted_units": 4.0,
+                    "description": "Introduction to Accounting for Managers"
+                }
+            ],
+            "manual_summary": {},
+            "sum_attempted_units_completed_c_or_better": "",
+            "csusm_cum_gpa": "",
+            "overall_totals_attempted": "",
+            "overall_totals_earned": ""
+        }
+    },
+    "aaaa": {
+        "password": "aaaa",
+        "filled_out_form": false
+    },
+    "fresh1": {
+        "password": "123",
+        "filled_out_form": true,
+        "transcript": {
+            "courses": [
+                {
+                    "term": "Spring 2026",
+                    "course": "CS100",
+                    "grade": "A",
+                    "attempted_units": 3.0,
+                    "description": "Introduction to the Computing Fields"
+                }
+            ],
+            "manual_summary": {},
+            "sum_attempted_units_completed_c_or_better": "",
+            "csusm_cum_gpa": "",
+            "overall_totals_attempted": "",
+            "overall_totals_earned": ""
+        }
+    }
+}

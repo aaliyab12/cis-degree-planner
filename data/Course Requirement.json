@@ -1,0 +1,761 @@
+{
+    "major": "Computer Information Systems",
+    "institution": "California State University San Marcos",
+    "catalog_term": "2025-2026",
+    "total_units_required": 120,
+    "course_catalog_extra": [
+        {
+            "course_id": "CS 100",
+            "course_name": "Introduction to the Computing Fields",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "CS 231",
+            "course_name": "Assembly Language and Digital Circuits",
+            "units": 4,
+            "prerequisites": {
+                "type": "all",
+                "courses": [
+                    "CS 111"
+                ]
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "CS 433",
+            "course_name": "Operating Systems",
+            "units": 3,
+            "prerequisites": {
+                "type": "all",
+                "courses": [
+                    "CS 231",
+                    "CS 311"
+                ]
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "MATH 105",
+            "course_name": "Supported College Algebra",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "all",
+                "courses": [
+                    "MATH 5"
+                ]
+            }
+        },
+        {
+            "course_id": "MATH 5",
+            "course_name": "Recitation for Supported College Algebra",
+            "units": 1,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "all",
+                "courses": [
+                    "MATH 105"
+                ]
+            }
+        },
+        {
+            "course_id": "MATH 125",
+            "course_name": "Pre-Calculus",
+            "units": 4,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "MATH 162",
+            "course_name": "Calculus with Applications, II",
+            "units": 4,
+            "prerequisites": {
+                "type": "all",
+                "courses": [
+                    "MATH 160"
+                ]
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "MATH 260",
+            "course_name": "Calculus with Applications, III",
+            "units": 4,
+            "prerequisites": {
+                "type": "all",
+                "courses": [
+                    "MATH 162"
+                ]
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "MATH 260A",
+            "course_name": "Multivariable Integration",
+            "units": 1,
+            "prerequisites": {
+                "type": "all",
+                "courses": [
+                    "MATH 162"
+                ]
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "MATH 342",
+            "course_name": "Probability and Statistics for Engineers and Scientists",
+            "units": 3,
+            "prerequisites": {
+                "type": "all",
+                "courses": [
+                    "CS 111"
+                ]
+            },
+            "prerequisites_extra": {
+                "type": "any",
+                "courses": [
+                    "MATH 260",
+                    "MATH 260A"
+                ]
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "MATH 350",
+            "course_name": "Foundations for Theoretical Mathematics",
+            "units": 3,
+            "prerequisites": {
+                "type": "any",
+                "courses": [
+                    "MATH 160",
+                    "MATH 162"
+                ]
+            },
+            "corequisites": {
+                "type": "none"
+            },
+            "note": "MATH 160 requires A- or better for this path (not enforced by planner)"
+        }
+    ],
+    "preparation_for_major": {
+        "lower_division_core": [
+            {
+                "course_id": "CIS 100",
+                "course_name": "Introduction to Computer Information Systems",
+                "units": 3,
+                "note": "Preferred for students admitted as a CIS major",
+                "prerequisites": {
+                    "type": "none"
+                },
+                "corequisites": {
+                    "type": "none"
+                }
+            },
+            {
+                "course_id": "CS 111",
+                "course_name": "Computer Science I",
+                "units": 4,
+                "prerequisites": {
+                    "type": "none"
+                },
+                "corequisites": {
+                    "type": "any",
+                    "courses": [
+                        "MATH 125",
+                        "MATH 160"
+                    ]
+                }
+            },
+            {
+                "course_id": "CS 211",
+                "course_name": "Computer Science II",
+                "units": 4,
+                "prerequisites": {
+                    "type": "all",
+                    "courses": [
+                        "CS 111"
+                    ]
+                },
+                "corequisites": {
+                    "type": "all",
+                    "courses": [
+                        "MATH 160"
+                    ]
+                }
+            },
+            {
+                "course_id": "CIS 200",
+                "course_name": "Foundations of Information Systems",
+                "units": 3,
+                "prerequisites": {
+                    "type": "all",
+                    "courses": [
+                        "CIS 100"
+                    ]
+                },
+                "corequisites": {
+                    "type": "none"
+                }
+            }
+        ],
+        "non_computer_science_supporting_courses": [
+            {
+                "course_id": "MATH 160",
+                "course_name": "Calculus with Applications I",
+                "units": 3,
+                "prerequisites": {
+                    "type": "none"
+                },
+                "corequisites": {
+                    "type": "none"
+                }
+            },
+            {
+                "course_id": "MATH 270",
+                "course_name": "Basic Discrete Mathematics",
+                "units": 3,
+                "prerequisites": {
+                    "type": "any",
+                    "courses": [
+                        "MATH 160"
+                    ]
+                },
+                "corequisites": {
+                    "type": "none"
+                }
+            },
+            {
+                "course_id": "ACCT 203",
+                "course_name": "Introduction to Accounting for Managers",
+                "units": 4,
+                "prerequisites": {
+                    "type": "none"
+                },
+                "corequisites": {
+                    "type": "none"
+                }
+            },
+            {
+                "course_id": "ECON 201",
+                "course_name": "Principles of Microeconomics",
+                "units": 3,
+                "prerequisites": {
+                    "type": "none"
+                },
+                "corequisites": {
+                    "type": "none"
+                }
+            },
+            {
+                "course_id": "ECON 202",
+                "course_name": "Principles of Macroeconomics",
+                "units": 3,
+                "prerequisites": {
+                    "type": "none"
+                },
+                "corequisites": {
+                    "type": "none"
+                }
+            },
+            {
+                "course_id": "MATH 242",
+                "course_name": "Introduction to Statistics",
+                "units": 3,
+                "prerequisites": {
+                    "type": "any",
+                    "courses": [
+                        "MATH 160"
+                    ]
+                },
+                "corequisites": {
+                    "type": "none"
+                }
+            },
+            {
+                "course_id": "MKTG 302",
+                "course_name": "Foundations of Marketing",
+                "units": 3,
+                "prerequisites": {
+                    "type": "all",
+                    "courses": [
+                        "ACCT 203",
+                        "ECON 201",
+                        "ECON 202",
+                        "MATH 160"
+                    ]
+                },
+                "corequisites": {
+                    "type": "none"
+                }
+            },
+            {
+                "course_id": "OM 302",
+                "course_name": "Foundations of Operations Management",
+                "units": 3,
+                "prerequisites": {
+                    "type": "all",
+                    "courses": [
+                        "ACCT 203",
+                        "ECON 201",
+                        "ECON 202",
+                        "MATH 160",
+                        "MATH 242"
+                    ]
+                },
+                "corequisites": {
+                    "type": "none"
+                }
+            }
+        ]
+    },
+    "upper_division_major_requirements": [
+        {
+            "course_id": "CS 310",
+            "course_name": "Social Issues and Professional Practices in Computing",
+            "units": 3,
+            "prerequisites": {
+                "type": "all",
+                "courses": [
+                    "CS 111"
+                ]
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "CS 311",
+            "course_name": "Data Structures and Algorithms",
+            "units": 3,
+            "prerequisites": {
+                "type": "all",
+                "courses": [
+                    "CS 211"
+                ]
+            },
+            "corequisites": {
+                "type": "any",
+                "courses": [
+                    "MATH 270",
+                    "MATH 350"
+                ]
+            }
+        },
+        {
+            "course_id": "CS 370",
+            "course_name": "Introduction to Software Engineering",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "all",
+                "courses": [
+                    "CS 311",
+                    "MATH 270"
+                ]
+            }
+        },
+        {
+            "course_id": "CS 436",
+            "course_name": "Introduction to Networking",
+            "units": 3,
+            "prerequisites": {
+                "type": "all",
+                "courses": [
+                    "CS 311"
+                ]
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "CS 443",
+            "course_name": "Database Management Systems",
+            "units": 3,
+            "prerequisites": {
+                "type": "all",
+                "courses": [
+                    "CS 311"
+                ]
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "CS 452",
+            "course_name": "Introduction to Computer Security",
+            "units": 3,
+            "prerequisites": {
+                "type": "any",
+                "courses": [
+                    "CS 433",
+                    "CIS 444"
+                ]
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "CIS 341",
+            "course_name": "Computer System Analysis and Design",
+            "units": 3,
+            "prerequisites": {
+                "type": "all",
+                "courses": [
+                    "CS 211"
+                ]
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "CIS 444",
+            "course_name": "Web Programming",
+            "units": 3,
+            "prerequisites": {
+                "type": "all",
+                "courses": [
+                    "CS 443"
+                ]
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "CIS 470",
+            "course_name": "Introduction to Intelligent Information Systems",
+            "units": 3,
+            "prerequisites": {
+                "type": "all",
+                "courses": [
+                    "CS 311"
+                ]
+            },
+            "corequisites": {
+                "type": "any",
+                "courses": [
+                    "MATH 242",
+                    "MATH 342"
+                ]
+            }
+        },
+        {
+            "course_id": "CIS 490",
+            "course_name": "Project Management and Practice",
+            "units": 3,
+            "prerequisites": {
+                "type": "all",
+                "courses": [
+                    "CIS 200",
+                    "CIS 444"
+                ],
+                "note": "Offered spring only"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        }
+    ],
+    "CS/CIS Electives (Specific)": [
+        {
+            "course_id": "CS 421",
+            "course_name": "Theory of Computing",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "CS 435",
+            "course_name": "Real-Time Concepts for Embedded Systems",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "CS 446",
+            "course_name": "Cloud Computing",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "CS 471",
+            "course_name": "Introduction to Artificial Intelligence",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "CS 481",
+            "course_name": "Introduction to Mobile Programming",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "CS 485",
+            "course_name": "Game Programming",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        }
+    ],
+    "CIS/CS Electives": [
+        {
+            "course_id": "CS Elective",
+            "course_name": "Computer Science Elective",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "CS Elective",
+            "course_name": "Computer Science Elective 2",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "CS Elective",
+            "course_name": "Computer Science Elective 3",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        }
+    ],
+    "GE Requirements": [
+        {
+            "course_id": "GE Requirement",
+            "course_name": "GE Requirement",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "GE Requirement",
+            "course_name": "GE Requirement",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "GE Requirement",
+            "course_name": "GE Requirement",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "GE Requirement",
+            "course_name": "GE Requirement",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "GE Requirement",
+            "course_name": "GE Requirement",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "GE Requirement",
+            "course_name": "GE Requirement",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "GE Requirement",
+            "course_name": "GE Requirement",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "GE Requirement",
+            "course_name": "GE Requirement",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "GE Requirement",
+            "course_name": "GE Requirement",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "GE Requirement",
+            "course_name": "GE Requirement",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "GE Requirement",
+            "course_name": "GE Requirement",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "GE Requirement",
+            "course_name": "GE Requirement",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "GE Requirement",
+            "course_name": "GE Requirement",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "GE Requirement",
+            "course_name": "GE Requirement",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        },
+        {
+            "course_id": "GE Requirement",
+            "course_name": "GE Requirement",
+            "units": 3,
+            "prerequisites": {
+                "type": "none"
+            },
+            "corequisites": {
+                "type": "none"
+            }
+        }
+    ]
+}

@@ -1,0 +1,506 @@
+{
+    "anna": {
+        "username": "anna",
+        "missing": {
+            "flat_courses": [
+                "CIS100",
+                "CS100",
+                "CS111",
+                "CIS200",
+                "ECON201",
+                "MATH160",
+                "MATH242",
+                "OM302",
+                "CS310",
+                "CS452",
+                "CIS470"
+            ]
+        }
+    },
+    "fresh": {
+        "username": "fresh",
+        "missing": {
+            "flat_courses": [
+                "CIS100",
+                "CS111",
+                "CS211",
+                "CIS200",
+                "MATH160",
+                "MATH270",
+                "ACCT203",
+                "ECON201",
+                "ECON202",
+                "MATH242",
+                "MKTG302",
+                "OM302",
+                "CS310",
+                "CS311",
+                "CS370",
+                "CS436",
+                "CS443",
+                "CS452",
+                "CIS341",
+                "CIS444",
+                "CIS470",
+                "CIS490",
+                "CS421",
+                "CS435",
+                "CS446",
+                "CS471",
+                "CS481",
+                "CS485",
+                "CSELECTIVE",
+                "CSELECTIVE",
+                "CSELECTIVE",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT"
+            ]
+        },
+        "recommended_plan": [
+            {
+                "term": "Fall 2026",
+                "units": 16,
+                "courses": [
+                    "CIS 100",
+                    "CS 111",
+                    "MATH 160",
+                    "GE Requirement",
+                    "GE Requirement"
+                ]
+            },
+            {
+                "term": "Spring 2027",
+                "units": 16,
+                "courses": [
+                    "CIS 200",
+                    "CS 310",
+                    "CS 211",
+                    "GE Requirement",
+                    "GE Requirement"
+                ]
+            },
+            {
+                "term": "Fall 2027",
+                "units": 16,
+                "courses": [
+                    "CS 311",
+                    "MATH 270",
+                    "ACCT 203",
+                    "GE Requirement",
+                    "GE Requirement"
+                ]
+            },
+            {
+                "term": "Spring 2028",
+                "units": 15,
+                "courses": [
+                    "CS 436",
+                    "CS 443",
+                    "ECON 201",
+                    "GE Requirement",
+                    "GE Requirement"
+                ]
+            },
+            {
+                "term": "Fall 2028",
+                "units": 15,
+                "courses": [
+                    "CIS 341",
+                    "CIS 444",
+                    "ECON 202",
+                    "GE Requirement",
+                    "GE Requirement"
+                ]
+            },
+            {
+                "term": "Spring 2029",
+                "units": 15,
+                "courses": [
+                    "CIS 470",
+                    "CS 452",
+                    "MATH 242",
+                    "CSELECTIVE|CS421",
+                    "GE Requirement"
+                ]
+            },
+            {
+                "term": "Fall 2029",
+                "units": 15,
+                "courses": [
+                    "CSELECTIVE|CS446",
+                    "CS 370",
+                    "MKTG 302",
+                    "GE Requirement",
+                    "GE Requirement"
+                ]
+            },
+            {
+                "term": "Spring 2030",
+                "units": 15,
+                "courses": [
+                    "CIS 490",
+                    "CSELECTIVE|CS435",
+                    "OM 302",
+                    "GE Requirement",
+                    "GE Requirement"
+                ]
+            }
+        ]
+    },
+    "testertranscript": {
+        "username": "testertranscript",
+        "missing": {
+            "flat_courses": [
+                "CIS100",
+                "CIS200",
+                "MATH242",
+                "OM302",
+                "CS310",
+                "CS452",
+                "CIS470",
+                "CS421",
+                "CS435",
+                "CS446",
+                "CS471",
+                "CS481",
+                "CS485",
+                "CSELECTIVE",
+                "CSELECTIVE",
+                "CSELECTIVE"
+            ]
+        },
+        "recommended_plan": [
+            {
+                "term": "Fall 2026",
+                "units": 15,
+                "courses": [
+                    "CIS 100",
+                    "CIS 200",
+                    "CS 310",
+                    "CIS 470",
+                    "CS 452"
+                ]
+            },
+            {
+                "term": "Spring 2027",
+                "units": 15,
+                "courses": [
+                    "MATH 242",
+                    "CS Elective",
+                    "CS Elective",
+                    "CS Elective",
+                    "OM 302"
+                ]
+            }
+        ]
+    },
+    "tester": {
+        "username": "tester",
+        "missing": {
+            "flat_courses": [
+                "CIS100",
+                "CIS200",
+                "CS310",
+                "CS452",
+                "CIS470"
+            ]
+        },
+        "recommended_plan": [
+            {
+                "term": "Fall 2026",
+                "units": 15,
+                "courses": [
+                    "CIS 100",
+                    "CIS 200",
+                    "CS 310",
+                    "CIS 470",
+                    "CS 452"
+                ]
+            }
+        ]
+    },
+    "aaa": {
+        "username": "aaa",
+        "missing": {
+            "flat_courses": [
+                "CIS100",
+                "CS111",
+                "CS211",
+                "CIS200",
+                "MATH160",
+                "MATH270",
+                "ECON201",
+                "ECON202",
+                "MATH242",
+                "MKTG302",
+                "OM302",
+                "CS310",
+                "CS311",
+                "CS370",
+                "CS436",
+                "CS443",
+                "CS452",
+                "CIS341",
+                "CIS444",
+                "CIS470",
+                "CIS490",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "CSELECTIVE",
+                "CSELECTIVE",
+                "CSELECTIVE"
+            ]
+        },
+        "recommended_plan": [
+            {
+                "term": "Fall 2026",
+                "units": 16,
+                "courses": [
+                    "CIS 100",
+                    "CS 111",
+                    "MATH 160",
+                    "GE Requirement",
+                    "GE Requirement"
+                ]
+            },
+            {
+                "term": "Spring 2027",
+                "units": 16,
+                "courses": [
+                    "CIS 200",
+                    "CS 310",
+                    "CS 211",
+                    "GE Requirement",
+                    "GE Requirement"
+                ]
+            },
+            {
+                "term": "Fall 2027",
+                "units": 15,
+                "courses": [
+                    "CS 311",
+                    "MATH 270",
+                    "GE Requirement",
+                    "GE Requirement",
+                    "CS 436"
+                ]
+            },
+            {
+                "term": "Spring 2028",
+                "units": 15,
+                "courses": [
+                    "CS 443",
+                    "ECON 201",
+                    "GE Requirement",
+                    "GE Requirement",
+                    "CIS 341"
+                ]
+            },
+            {
+                "term": "Fall 2028",
+                "units": 15,
+                "courses": [
+                    "CIS 444",
+                    "ECON 202",
+                    "GE Requirement",
+                    "GE Requirement",
+                    "CIS 470"
+                ]
+            },
+            {
+                "term": "Spring 2029",
+                "units": 15,
+                "courses": [
+                    "CS 452",
+                    "MATH 242",
+                    "CS Elective",
+                    "GE Requirement",
+                    "CS Elective"
+                ]
+            },
+            {
+                "term": "Fall 2029",
+                "units": 15,
+                "courses": [
+                    "CS 370",
+                    "MKTG 302",
+                    "GE Requirement",
+                    "GE Requirement",
+                    "CIS 490"
+                ]
+            },
+            {
+                "term": "Spring 2030",
+                "units": 12,
+                "courses": [
+                    "CS Elective",
+                    "OM 302",
+                    "GE Requirement",
+                    "GE Requirement"
+                ]
+            }
+        ]
+    },
+    "fresh1": {
+        "username": "fresh1",
+        "missing": {
+            "flat_courses": [
+                "CIS100",
+                "CS111",
+                "CS211",
+                "CIS200",
+                "MATH160",
+                "MATH270",
+                "ACCT203",
+                "ECON201",
+                "ECON202",
+                "MATH242",
+                "MKTG302",
+                "OM302",
+                "CS310",
+                "CS311",
+                "CS370",
+                "CS436",
+                "CS443",
+                "CS452",
+                "CIS341",
+                "CIS444",
+                "CIS470",
+                "CIS490",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "GEREQUIREMENT",
+                "CSELECTIVE",
+                "CSELECTIVE",
+                "CSELECTIVE"
+            ]
+        },
+        "recommended_plan": [
+            {
+                "term": "Fall 2026",
+                "units": 16,
+                "courses": [
+                    "CS 111",
+                    "MATH 160",
+                    "GE Requirement",
+                    "GE Requirement",
+                    "CIS 200"
+                ]
+            },
+            {
+                "term": "Spring 2027",
+                "units": 16,
+                "courses": [
+                    "CS 310",
+                    "CS 211",
+                    "GE Requirement",
+                    "GE Requirement",
+                    "CS 311"
+                ]
+            },
+            {
+                "term": "Fall 2027",
+                "units": 16,
+                "courses": [
+                    "MATH 270",
+                    "ACCT 203",
+                    "GE Requirement",
+                    "GE Requirement",
+                    "CS 436"
+                ]
+            },
+            {
+                "term": "Spring 2028",
+                "units": 15,
+                "courses": [
+                    "CS 443",
+                    "ECON 201",
+                    "GE Requirement",
+                    "GE Requirement",
+                    "CIS 341"
+                ]
+            },
+            {
+                "term": "Fall 2028",
+                "units": 15,
+                "courses": [
+                    "CIS 444",
+                    "ECON 202",
+                    "GE Requirement",
+                    "GE Requirement",
+                    "CIS 470"
+                ]
+            },
+            {
+                "term": "Spring 2029",
+                "units": 15,
+                "courses": [
+                    "CS 452",
+                    "MATH 242",
+                    "CS Elective",
+                    "GE Requirement",
+                    "CS Elective"
+                ]
+            },
+            {
+                "term": "Fall 2029",
+                "units": 15,
+                "courses": [
+                    "CS 370",
+                    "MKTG 302",
+                    "GE Requirement",
+                    "GE Requirement",
+                    "CIS 490"
+                ]
+            },
+            {
+                "term": "Spring 2030",
+                "units": 12,
+                "courses": [
+                    "CS Elective",
+                    "OM 302",
+                    "GE Requirement",
+                    "GE Requirement"
+                ]
+            }
+        ]
+    }
+}
